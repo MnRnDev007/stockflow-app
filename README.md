@@ -48,4 +48,4 @@ Este projeto foi desenvolvido com foco em aprendizado e prática de desenvolvime
 ## 👨‍💻 Autor
 
 Renan Santana  
-Desenvolvedor Mobile em formação.
+Desenvolvedor Mobile em formação.# stockflow-app
