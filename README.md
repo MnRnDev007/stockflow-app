@@ -1,22 +1,51 @@
-#  StockFlow
+# 📦 StockFlow
 
-Aplicativo de controle de estoque desenvolvido com React Native + Expo.
+Aplicativo mobile para controle de estoque desenvolvido com **React Native + Expo**.
 
-##  Funcionalidades
+O objetivo do projeto é permitir o controle simples de produtos, entradas e saídas de estoque, simulando um sistema utilizado em operações logísticas.
 
-- Cadastro de produtos
-- Entrada e saída de estoque
-- Persistência com AsyncStorage
-- Context API para gerenciamento global
+## 🚀 Funcionalidades
 
-##  Tecnologias 
+- 📦 Cadastro de produtos
+- 📉 Registro de saída de produtos
+- 📈 Registro de entrada de produtos
+- 📊 Atualização automática do estoque
+- 💾 Persistência de dados no dispositivo
+
+## 🛠 Tecnologias utilizadas
 
 - React Native
 - Expo
 - Context API
 - AsyncStorage
+- JavaScript
 
-##  Preview
+## 📱 Screenshots
 
+| Dashboard |
+|-----------|
+| (coloque aqui as imagens do app) |
 
-Desenvolvido por Renan Santana 🚀
+## 📂 Estrutura do projeto
+
+app/
+index.jsx
+product.jsx
+movements.jsx
+
+src/
+context/
+StockContext.jsx
+
+## 📱 Screenshots
+
+![Dashboard](assets/screenshots/dashboard.png)
+
+## 🎯 Objetivo do projeto
+
+Este projeto foi desenvolvido com foco em aprendizado e prática de desenvolvimento mobile utilizando React Native.
+
+## 👨‍💻 Autor
+
+Renan Santana  
+Desenvolvedor Mobile em formação.
